@@ -2,11 +2,12 @@
 
 import org.testng.annotations.Test;
 
-import Base.BaseClass1;
+import Base.BaseClass;
+
 import Page.LoginPage;
 
 public class LoginPageTest
-        extends BaseClass1 {
+        extends BaseClass {
 
     @Test
     public void loginTest()

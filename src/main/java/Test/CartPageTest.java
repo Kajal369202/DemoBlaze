@@ -4,13 +4,13 @@ package Test;
 
 	import org.testng.annotations.Test;
 
-	import Base.BaseClass1;
+	import Base.BaseClass;
 
 	import Page.CartPage;
 	import Page.HomePage;
 	import Page.LoginPage;
 
-	public class CartPageTest extends BaseClass1 {
+	public class CartPageTest extends BaseClass{
 
 	    @Test
 	    public void cartPageTest()

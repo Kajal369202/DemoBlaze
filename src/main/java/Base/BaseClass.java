@@ -1,4 +1,4 @@
- package BaseClass1
+ package Base;
 
 import java.io.IOException;
 import java.lang.reflect.Method;
@@ -15,7 +15,7 @@ import com.aventstack.extentreports.*;
 import com.aventstack.extentreports.reporter.ExtentSparkReporter;
 import com.aventstack.extentreports.reporter.configuration.Theme;
 
-public class BaseClass1 {
+public class BaseClass {
 
     public WebDriver driver;
     public static ExtentSparkReporter reporter;

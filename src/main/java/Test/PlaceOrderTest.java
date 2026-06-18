@@ -4,14 +4,15 @@ package Test;
 
 	import org.testng.annotations.Test;
 
-	import Base.BaseClass1;
+import Base.BaseClass;
+import Base.BaseClass1;
 
 	import Page.CartPage;
 	import Page.HomePage;
 	import Page.LoginPage;
 	import Page.PlaceOrderPage;
 
-	public class PlaceOrderTest extends BaseClass1 {
+	public class PlaceOrderTest extends BaseClass {
 
 	    @Test
 	    public void placeOrderTest()

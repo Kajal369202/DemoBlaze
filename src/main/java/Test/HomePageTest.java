@@ -5,13 +5,14 @@ package Test;
 	import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
 
-	import Base.BaseClass1;
+import Base.BaseClass;
+
 
 	import Page.HomePage;
 	import Page.LoginPage;
 
 
-	public class HomePageTest extends BaseClass1 {
+	public class HomePageTest extends BaseClass {
 
 	    @Test(priority=1)
 	    public void homePageTest()
